@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scriptguard · Content safety analyzer</title>
+<meta name="description" content="Score any script for toxicity, copyright risk and cultural sensitivity in one pass.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fustat:wght@700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="glow" aria-hidden="true"><i class="g1"></i><i class="g2"></i></div>
+
+<nav class="nav">
+  <a class="brand" href="#">Scriptguard</a>
+  <a href="#">Home</a><a href="#analyze">Analyzer</a><a href="#checks">Checks</a><a href="#trust">Company</a>
+  <a class="glass-btn" href="#analyze">Analyze <svg viewBox="0 0 16 16"><path d="M3 8h9M8 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+</nav>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="left">
+      <div class="rating"><span class="stars" aria-hidden="true">★★★★★</span> Rated 4.9/5 by 2700+ customers</div>
+      <h1>Scan smarter, publish safer</h1>
+      <p class="sub">Paste any script or post and get three safety scores in one pass: toxicity, copyright risk and cultural sensitivity.</p>
+      <a class="cta" href="#analyze">Get Started Now <span class="dot"><svg viewBox="0 0 16 16"><path d="M3 8h9M8 4l4 4-4 4" fill="none" stroke="#0084FF" stroke-width="1.8"/></svg></span></a>
+    </div>
+    <div class="right">
+      <div class="orb">
+        <div class="orb-fallback"></div>
+        <video autoplay loop muted playsinline aria-hidden="true" id="orb">
+          <source src="https://future.co/images/homepage/glassy-orb/orb-purple.webm" type="video/webm">
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <section class="analyze" id="analyze">
+    <h2>Analyze a script</h2>
+    <p class="note">Three checks run in parallel on the same text.</p>
+    <div class="panel glass">
+      <textarea id="text" rows="8" placeholder="Paste your script, caption or article here" aria-label="Text to analyze"></textarea>
+      <div class="actions">
+        <button class="cta" id="go">Run analysis <span class="dot"><svg viewBox="0 0 16 16"><path d="M3 8h9M8 4l4 4-4 4" fill="none" stroke="#0084FF" stroke-width="1.8"/></svg></span></button>
+        <button class="link" id="sample" type="button">Use a sample script</button>
+        <span class="count" id="count">0 characters</span>
+      </div>
+      <p class="err" id="err" role="alert"></p>
+    </div>
+
+    <div class="results" id="checks" hidden>
+      <div class="verdict glass" id="verdict"></div>
+      <div class="cards" id="cards"></div>
+    </div>
+  </section>
+
+  <section class="trust" id="trust">
+    <p>Trusted by Top-tier product companies</p>
+    <div class="logos">
+      <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="12" cy="12" r="3.5" fill="currentColor"/></svg>Orbit</span>
+      <span><svg viewBox="0 0 24 24"><path d="M3 17a5 5 0 015-5 6 6 0 0111-2 4 4 0 011 8H8a5 5 0 01-5-1z" fill="currentColor"/></svg>Nimbus</span>
+      <span><svg viewBox="0 0 24 24"><path d="M12 3l10 18H2z" fill="currentColor"/></svg>Vertex</span>
+      <span><svg viewBox="0 0 24 24"><path d="M12 2l9 5v10l-9 5-9-5V7z" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>Prism</span>
+      <span><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0116 0" fill="none" stroke="currentColor" stroke-width="3"/><rect x="3" y="14" width="18" height="4" rx="2" fill="currentColor"/></svg>Halo</span>
+    </div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
